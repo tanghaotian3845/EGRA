@@ -1,6 +1,6 @@
-# EGRA
+# Evidence-Grounded Reliable Anchoring for Interactive Text-to-Image Person Re-identification (ACM MM 2026)
 
-Code for **Evidence-Grounded Reliable Anchoring for Interactive Text-to-Image Person Re-identification** (ACM MM 2026).
+
 
 ## Requirements
 
@@ -31,7 +31,3 @@ Datasets: [CUHK-PEDES, ICFG-PEDES, RSTPReid](https://github.com/anosorae/IRRA/).
   year={2026}
 }
 ```
-
-## Acknowledgement
-
-This code is built upon [ICL](https://github.com/QinYang79/ICL) (CVPR 2025).
