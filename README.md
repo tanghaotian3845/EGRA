@@ -1,6 +1,6 @@
 # Evidence-Grounded Reliable Anchoring for Interactive Text-to-Image Person Re-identification (ACM MM 2026)
 
-
+![EGRA framework](assets/framework.png)
 
 ## Requirements
 
