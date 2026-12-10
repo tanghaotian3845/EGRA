@@ -31,3 +31,4 @@ Datasets: [CUHK-PEDES, ICFG-PEDES, RSTPReid](https://github.com/anosorae/IRRA/).
   year={2026}
 }
 ```
+If you have any problems, contact me via 220255062@seu.edu.cn
