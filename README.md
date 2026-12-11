@@ -11,12 +11,7 @@
 - qwen-vl-utils, easydict, ftfy, prettytable, nltk, openai
 - 2 GPUs for vLLM inference (`tensor_parallel_size=2`)
 
-```bash
-conda create -n egra python=3.10
-conda activate egra
-pip install torch==2.8.0 torchvision==0.23.0 --index-url https://download.pytorch.org/whl/cu128
-pip install vllm==0.11.0 transformers==4.57.1 qwen-vl-utils easydict ftfy prettytable nltk openai
-```
+
 
 Datasets: [CUHK-PEDES, ICFG-PEDES, RSTPReid](https://github.com/anosorae/IRRA/). MLLM: [Qwen2-VL-7B-Instruct](https://huggingface.co/Qwen/Qwen2-VL-7B-Instruct).
 
