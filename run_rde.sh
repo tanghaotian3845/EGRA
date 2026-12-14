@@ -1,12 +1,12 @@
 #!/bin/bash
-root_dir=/home/qinyang/projects/data
+root_dir=/home/projects/data
 tau=0.015 
 margin=0.1
 noisy_rate=0.0  #0.0 0.2 0.5 0.8
 select_ratio=0.3
 loss=TAL
 DATASET_NAME=RSTPReid
-# CUHK-PEDES ICFG-PEDES RSTPReid UFine6926
+# CUHK-PEDES ICFG-PEDES RSTPReid
 
 noisy_file=./noiseindex/${DATASET_NAME}_${noisy_rate}.npy
 CUDA_VISIBLE_DEVICES=1 \
@@ -25,5 +25,4 @@ CUDA_VISIBLE_DEVICES=1 \
     --dataset_name $DATASET_NAME \
     --loss_names ${loss}+sr${select_ratio}_tau${tau}_margin${margin}_n${noisy_rate}+aug+pre \
     --num_epoch 60 \
-    # --text_length 168  # for UFine6926
     # --text_length 77 
