@@ -5,9 +5,9 @@ embed_model_path=/root/paddlejob/workspace/tanghaotian/lab/exp/rde/RSTPReid/2026
 model_dir=/root/paddlejob/workspace/tanghaotian/lab/model/qwen2vl_7b_eal
 root_dir=/root/paddlejob/workspace/tanghaotian/lab/data
 
-xi=0.50 # target-CUHK-PEDES/RSTPReid/UFine6926: 0.5, target-ICFG-PEDES: 0.55
+xi=0.50 # target-CUHK-PEDES/RSTPReid 0.5, target-ICFG-PEDES: 0.55
 lambda=0.80
-iaq_scheme=A        # A: IAQ (EGRA)   off: ICL's first-positive anchor
+iaq_scheme=A        
 iaq_m=3             # shortlist size M of P_q
 source=RSTPReid     # CUHK-PEDES ICFG-PEDES RSTPReid UFine6926
 target=RSTPReid     # CUHK-PEDES ICFG-PEDES RSTPReid UFine6926
