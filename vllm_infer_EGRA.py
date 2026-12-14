@@ -29,11 +29,6 @@ from qwen_vl_utils import process_vision_info
 from openai import OpenAI    
 import time
 
-
-# --------------------------------------------------------------------------- #
-# EGRA: caption -> structured evidence phi(.) (Appendix B)
-# --------------------------------------------------------------------------- #
-
 KEY_ORDER = ["gender", "upper", "lower", "shoes", "headwear", "bag"]   # K
 
 
@@ -45,10 +40,6 @@ def phi(caption: str) -> Dict[str, str]:
     """
     raise NotImplementedError
 
-
-# --------------------------------------------------------------------------- #
-# EGRA: Interaction-Ready Anchor Qualification (IAQ, Sec. 3.3)
-# --------------------------------------------------------------------------- #
 
 # T_key of EAL, minus the "<image>" placeholder that vLLM's chat template injects
 T_KEY = """Extract structured evidence from the image.
